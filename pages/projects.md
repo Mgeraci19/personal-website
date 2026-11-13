@@ -36,4 +36,15 @@ obsidian://advanced-uri?vault=<vault>&filepath=<note>
 
 ---
 
+### Scriptionary
+**A multiplayer word and drawing game**
+
+A browser game for 2 to 8 players that mixes a tile word game with a drawing game. Each player finds words with their tiles, the active player draws one of them, and the other players guess it. It works on phones and needs no account: one player creates a room and shares the code.
+
+*   **Stack**: TypeScript, React, Cloudflare Workers, Durable Objects
+*   **Status**: <span style={{color: "var(--primary)"}}>Live</span>
+*   **Links**: [Play it](https://game.mikegeraci.me)
+
+---
+
 ## TODO - Add other projects
