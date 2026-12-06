@@ -1,0 +1,244 @@
+.layer {
+    --kb-acc: var(--foreground);
+    --kb-cap: #1e212a;
+    --kb-cap-empty: #12141a;
+    --kb-line: #2e3340;
+    --kb-muted: #9aa1ae;
+    display: grid;
+    gap: 12px;
+    margin-top: 1.5rem;
+}
+
+.num { --kb-acc: var(--kb-num); }
+.nav { --kb-acc: var(--kb-nav); }
+.win { --kb-acc: var(--kb-win); }
+
+.legend,
+.layer {
+    --kb-num: #f0a04b;
+    --kb-nav: #3cc7be;
+    --kb-win: #9194ff;
+}
+
+.legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 18px;
+    font-size: 0.95rem;
+}
+
+.legend span {
+    display: inline-flex;
+    gap: 6px;
+    align-items: center;
+}
+
+.legend i {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.layerHead {
+    display: flex;
+    align-items: baseline;
+    gap: 14px;
+    flex-wrap: wrap;
+    border-top: 3px solid var(--kb-acc);
+    padding-top: 12px;
+}
+
+.layerName {
+    font-size: 1.5rem;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+    color: var(--kb-acc);
+}
+
+.how {
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    color: var(--kb-muted);
+}
+
+.note {
+    color: var(--kb-muted);
+    font-size: 1rem;
+    margin: 0;
+}
+
+/* The board is wider than the text column, so it breaks out and scrolls on small screens. */
+.boardWrap {
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(800px, calc(100vw - 2rem));
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 6px 12px 30px;
+}
+
+.board {
+    display: flex;
+    justify-content: space-between;
+    gap: 36px;
+    min-width: 740px;
+}
+
+.half {
+    display: grid;
+    gap: 10px;
+}
+
+.cols {
+    display: flex;
+    gap: 5px;
+}
+
+.col {
+    display: grid;
+    gap: 5px;
+    align-content: start;
+}
+
+.key {
+    width: 56px;
+    height: 50px;
+    border-radius: 7px;
+    background: var(--kb-cap);
+    border: 1px solid var(--kb-line);
+    box-shadow: 0 2px 0 var(--kb-line);
+    display: grid;
+    place-content: center;
+    text-align: center;
+    padding: 2px;
+    font-family: var(--font-mono);
+    font-weight: 700;
+    font-size: 13px;
+    line-height: 1.15;
+}
+
+.long {
+    font-size: 10.5px;
+    font-weight: 500;
+}
+
+.empty {
+    background: var(--kb-cap-empty);
+    box-shadow: none;
+    border-style: dashed;
+}
+
+.hold {
+    display: block;
+    font-size: 9.5px;
+    font-weight: 500;
+    color: var(--kb-acc);
+    margin-top: 3px;
+    letter-spacing: 0.02em;
+}
+
+.base .hold {
+    color: var(--kb-muted);
+}
+
+.held {
+    background: var(--kb-acc);
+    border-color: var(--kb-acc);
+    box-shadow: none;
+    color: var(--background);
+    font-size: 11px;
+}
+
+.thumbs {
+    display: flex;
+    gap: 6px;
+}
+
+.left .thumbs {
+    justify-content: flex-end;
+    transform: rotate(8deg);
+    transform-origin: right top;
+}
+
+.right .thumbs {
+    justify-content: flex-start;
+    transform: rotate(-8deg);
+    transform-origin: left top;
+}
+
+.thumb {
+    width: 62px;
+    height: 56px;
+}
+
+.combosTitle {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--kb-muted);
+    font-weight: 600;
+}
+
+.combos ul {
+    list-style: none;
+    padding: 0;
+    margin: 8px 0 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.combos li {
+    display: inline-flex;
+    gap: 8px;
+    align-items: center;
+    border: 1px solid var(--kb-line);
+    border-radius: 999px;
+    padding: 4px 12px 4px 4px;
+    font-size: 0.9rem;
+    background: var(--kb-cap);
+    margin: 0;
+}
+
+.comboKeys {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    font-weight: 700;
+    background: var(--kb-cap-empty);
+    border-radius: 999px;
+    padding: 2px 8px;
+}
+
+.tuning li {
+    font-size: 1rem;
+    color: var(--kb-muted);
+}
+
+.tuning b {
+    color: var(--foreground);
+}
+
+.source {
+    margin-top: 1.5rem;
+}
+
+.source summary {
+    cursor: pointer;
+    font-family: var(--font-mono);
+    font-size: 0.9rem;
+    color: var(--primary);
+}
+
+.source pre {
+    margin-top: 12px;
+    padding: 1rem;
+    overflow-x: auto;
+    border: 1px solid var(--card-border);
+    border-radius: var(--border-radius);
+    background: var(--card-bg);
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    line-height: 1.5;
+}

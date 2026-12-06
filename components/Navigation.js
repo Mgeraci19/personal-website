@@ -23,6 +23,9 @@ export default function Navigation() {
                 <Link href="/links" className={styles.link}>
                     Links
                 </Link>
+                <Link href="/keyboard" className={styles.link}>
+                    Keyboard
+                </Link>
             </div>
         </nav>
     );

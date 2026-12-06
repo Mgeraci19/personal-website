@@ -1,0 +1,351 @@
+{
+ "layers": [
+  {
+   "name": "BASE",
+   "how": "Always on",
+   "note": "QWERTY. Hold a home-row letter for its modifier; the order is the same on both hands. Hold Esc or ' for Hyper. The bottom-left key opens the launcher (⌘Space).",
+   "keys": [
+    "`",
+    {
+     "t": "1",
+     "h": "hold: lock NUM"
+    },
+    {
+     "t": "2",
+     "h": "hold: lock NAV"
+    },
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "0",
+    "-",
+    "Tab",
+    "Q",
+    "W",
+    "E",
+    "R",
+    "T",
+    "Y",
+    "U",
+    "I",
+    "O",
+    "P",
+    "\\",
+    {
+     "t": "Esc",
+     "h": "Hyper"
+    },
+    {
+     "t": "A",
+     "h": "⌃"
+    },
+    {
+     "t": "S",
+     "h": "⌥"
+    },
+    {
+     "t": "D",
+     "h": "⌘"
+    },
+    {
+     "t": "F",
+     "h": "⇧"
+    },
+    "G",
+    "H",
+    {
+     "t": "J",
+     "h": "⇧"
+    },
+    {
+     "t": "K",
+     "h": "⌘"
+    },
+    {
+     "t": "L",
+     "h": "⌥"
+    },
+    {
+     "t": ";",
+     "h": "⌃"
+    },
+    {
+     "t": "'",
+     "h": "Hyper"
+    },
+    "Raycast",
+    "Z",
+    "X",
+    "C",
+    "V",
+    "B",
+    "N",
+    "M",
+    ",",
+    ".",
+    "/",
+    {
+     "t": "=",
+     "h": "Meh"
+    },
+    {
+     "t": "Space",
+     "h": "NAV"
+    },
+    "Left click",
+    {
+     "t": "Enter",
+     "h": "WIN"
+    },
+    {
+     "t": "Bksp",
+     "h": "NUM"
+    }
+   ]
+  },
+  {
+   "name": "NUM",
+   "how": "Hold Backspace",
+   "note": "A numpad on the right hand. Modifiers sit on the left home row, so ⌘1 or ⌥3 takes one hand for each part. Hold 1 on the base layer to lock NUM.",
+   "keys": [
+    "Back to BASE",
+    "!",
+    "@",
+    "#",
+    "$",
+    "%",
+    "^",
+    "&",
+    "*",
+    "(",
+    ")",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "7",
+    "8",
+    "9",
+    "[",
+    "]",
+    "Back to BASE",
+    "⌃ Ctrl",
+    "⌥ Opt",
+    "⌘ Cmd",
+    "⇧ Shift",
+    "",
+    "",
+    "4",
+    "5",
+    "6",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "0",
+    "1",
+    "2",
+    "3",
+    "",
+    "",
+    "",
+    "",
+    "",
+    {
+     "type": "held"
+    }
+   ]
+  },
+  {
+   "name": "NAV",
+   "how": "Hold Space",
+   "note": "Arrows on H J K L, with paging on the row below. Left hand: mouse clicks on the top row, one-shot modifiers on the home row, undo / cut / copy / paste / redo on the bottom row.",
+   "keys": [
+    "Back to BASE",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "a",
+    "⌘-",
+    "⌘0",
+    "⌘=",
+    "",
+    "",
+    "Middle click",
+    "Left click",
+    "Right click",
+    "",
+    "⇧⌘E",
+    "[c",
+    "[d",
+    "]d",
+    "␣hp",
+    "⌃⇧Space",
+    "Back to BASE",
+    {
+     "t": "⌃",
+     "h": "one-shot"
+    },
+    {
+     "t": "⌥",
+     "h": "one-shot"
+    },
+    {
+     "t": "⌘",
+     "h": "one-shot"
+    },
+    {
+     "t": "⇧",
+     "h": "one-shot"
+    },
+    "",
+    "←",
+    "↓",
+    "↑",
+    "→",
+    "⇧⌘F",
+    "Caps word",
+    "",
+    "Undo",
+    "Cut",
+    "Copy",
+    "Paste",
+    "Redo",
+    "Home",
+    "PgDn",
+    "PgUp",
+    "End",
+    "⌃⇧G",
+    "",
+    {
+     "type": "held"
+    },
+    "",
+    "",
+    "Del"
+   ]
+  },
+  {
+   "name": "WIN",
+   "how": "Hold Enter",
+   "note": "Tiling window manager keys on the left hand. E S D F is an inverted-T for focus. Hold A (Shift) with it to move the window. Focus and move cross to the next monitor at the edge.",
+   "keys": [
+    "Back to BASE",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Other screen",
+    "Focus ↑",
+    "Throw window ⇄ screen",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Service mode",
+    "⇧ Shift",
+    "Focus ←",
+    "Focus ↓",
+    "Focus →",
+    "Fullscreen",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Tiles",
+    "Accordion",
+    "Shrink",
+    "Grow",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Next window",
+    "Prev window",
+    {
+     "type": "held"
+    },
+    ""
+   ]
+  }
+ ],
+ "combos": [
+  {
+   "keys": [
+    "Q",
+    "A"
+   ],
+   "action": "Select all + copy"
+  },
+  {
+   "keys": [
+    "W",
+    "S"
+   ],
+   "action": "Copy"
+  },
+  {
+   "keys": [
+    "S",
+    "X"
+   ],
+   "action": "Cut"
+  },
+  {
+   "keys": [
+    "F",
+    "V"
+   ],
+   "action": "Paste"
+  },
+  {
+   "keys": [
+    "E",
+    "R"
+   ],
+   "action": "⌥⌘V"
+  },
+  {
+   "keys": [
+    "Y",
+    "H"
+   ],
+   "action": "⇧⌘Space"
+  }
+ ],
+ "source": "// Mike's Voyager — QWERTY, hand-edited QMK (started from Oryx export aNjmrJ).\n// Layer map + rationale: ../README.md. Rendered diagram: ../keymap.svg\n//\n// Top row: numbers; hold 1 = lock NUM, hold 2 = lock NAV, top-left on those layers = back to BASE.\n// Thumbs:   [Space / hold NAV] [Left click]      [Enter / hold WIN] [Bksp / hold NUM]\n// Pinkies:  hold Esc or ' = Hyper (app launcher), bottom-left = Raycast (Cmd+Space)\n//\n// All shortcuts use LEFT-side modifiers. Karabiner remaps Right Cmd/Right Option\n// system-wide, so right-side mods from this board would arrive as Hyper / Cmd+Ctrl.\n\n#include QMK_KEYBOARD_H\n#include \"version.h\"\n#define MOON_LED_LEVEL LED_LEVEL\n#ifndef ZSA_SAFE_RANGE\n#define ZSA_SAFE_RANGE SAFE_RANGE\n#endif\n\nenum layers { BASE, NUM, NAV, WIN };\n\nenum custom_keycodes {\n  RGB_SLD = ZSA_SAFE_RANGE,\n  ST_MACRO_0,\n  ST_MACRO_1,\n  ST_MACRO_2,\n  ST_MACRO_3,\n  ST_MACRO_4,\n  SEL_ALL_COPY,\n};\n\n// ── Home-row mods (same order both hands: Ctrl Alt Cmd Shift | Shift Cmd Alt Ctrl) ──\n#define HM_A    MT(MOD_LCTL, KC_A)\n#define HM_S    MT(MOD_LALT, KC_S)\n#define HM_D    MT(MOD_LGUI, KC_D)\n#define HM_F    MT(MOD_LSFT, KC_F)\n#define HM_J    MT(MOD_LSFT, KC_J)\n#define HM_K    MT(MOD_LGUI, KC_K)\n#define HM_L    MT(MOD_LALT, KC_L)\n#define HM_SCLN MT(MOD_LCTL, KC_SCLN)\n\n// ── Thumbs ──\n#define SPC_NAV LT(NAV, KC_SPACE)\n#define ENT_WIN LT(WIN, KC_ENTER)\n#define BSP_NUM LT(NUM, KC_BSPC)\n\n// ── Number row: tap = digit, hold = lock that layer (Back to BASE unlocks) ──\n#define NUM_1 LT(NUM, KC_1)\n#define NAV_2 LT(NAV, KC_2)\n\n// ── App shortcuts ──\n#define RAYCAST LGUI(KC_SPACE)           // set Raycast's hotkey to Cmd+Space\n#define UNDO    LGUI(KC_Z)\n#define REDO    LGUI(LSFT(KC_Z))\n#define CUT     LGUI(KC_X)\n#define COPY    LGUI(KC_C)\n#define PASTE   LGUI(KC_V)\n\n// ── AeroSpace (mod = Cmd+Ctrl; see ~/.config/aerospace/aerospace.toml) ──\n#define AS_LEFT  LCTL(LGUI(KC_LEFT))            // focus ←  (crosses monitors at the edge)\n#define AS_DOWN  LCTL(LGUI(KC_DOWN))\n#define AS_UP    LCTL(LGUI(KC_UP))\n#define AS_RGHT  LCTL(LGUI(KC_RIGHT))\n#define AS_NEXT  LCTL(LGUI(KC_TAB))             // next window, all monitors\n#define AS_PREV  LCTL(LGUI(LSFT(KC_TAB)))       // previous window, all monitors\n#define AS_SCRN  LCTL(LGUI(KC_DOT))             // jump to the other screen\n#define AS_THRW  LCTL(LGUI(LSFT(KC_DOT)))       // throw window to the other screen (and follow)\n#define AS_FULL  LCTL(LGUI(KC_F))\n#define AS_TILE  LCTL(LGUI(KC_SLASH))           // tiles, flip horizontal/vertical\n#define AS_ACRD  LCTL(LGUI(LSFT(KC_SLASH)))     // accordion\n#define AS_SHRK  LCTL(LGUI(KC_MINUS))\n#define AS_GROW  LCTL(LGUI(KC_EQUAL))\n#define AS_SRVC  LCTL(LGUI(KC_SCLN))            // service mode\n\nconst uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {\n  [BASE] = LAYOUT_voyager(\n    KC_GRAVE,       NUM_1,          NAV_2,          KC_3,           KC_4,           KC_5,                                           KC_6,           KC_7,           KC_8,           KC_9,           KC_0,           KC_MINUS,\n    KC_TAB,         KC_Q,           KC_W,           KC_E,           KC_R,           KC_T,                                           KC_Y,           KC_U,           KC_I,           KC_O,           KC_P,           KC_BSLS,\n    ALL_T(KC_ESCAPE),HM_A,          HM_S,           HM_D,           HM_F,           KC_G,                                           KC_H,           HM_J,           HM_K,           HM_L,           HM_SCLN,        ALL_T(KC_QUOTE),\n    RAYCAST,        KC_Z,           KC_X,           KC_C,           KC_V,           KC_B,                                           KC_N,           KC_M,           KC_COMMA,       KC_DOT,         KC_SLASH,       MEH_T(KC_EQUAL),\n                                                    SPC_NAV,        KC_MS_BTN1,                                     ENT_WIN,        BSP_NUM\n  ),\n  // NUM — hold Backspace (right thumb). Numpad on the right hand, mods on the left home row.\n  [NUM] = LAYOUT_voyager(\n    TO(BASE),       LSFT(KC_1),     LSFT(KC_2),     LSFT(KC_3),     LSFT(KC_4),     LSFT(KC_5),                                     LSFT(KC_6),     LSFT(KC_7),     LSFT(KC_8),     LSFT(KC_9),     LSFT(KC_0),     KC_TRANSPARENT,\n    KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT,                                 KC_TRANSPARENT, KC_7,           KC_8,           KC_9,           KC_LBRC,        KC_RBRC,\n    TO(BASE),       KC_LCTL,        KC_LALT,        KC_LGUI,        KC_LSFT,        KC_TRANSPARENT,                                 KC_TRANSPARENT, KC_4,           KC_5,           KC_6,           KC_TRANSPARENT, KC_TRANSPARENT,\n    KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT,                                 KC_0,           KC_1,           KC_2,           KC_3,           KC_TRANSPARENT, KC_TRANSPARENT,\n                                                    KC_TRANSPARENT, KC_TRANSPARENT,                                 KC_TRANSPARENT, KC_TRANSPARENT\n  ),\n  // NAV — hold Space (left thumb). Arrows on H J K L + editing on the right, mouse + clipboard + mods on the left.\n  [NAV] = LAYOUT_voyager(\n    TO(BASE),       KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT,                                 KC_TRANSPARENT, KC_TRANSPARENT, ST_MACRO_0,     LGUI(KC_MINUS), LGUI(KC_0),     LGUI(KC_EQUAL),\n    KC_TRANSPARENT, KC_TRANSPARENT, KC_MS_BTN3,     KC_MS_BTN1,     KC_MS_BTN2,     KC_TRANSPARENT,                                 LGUI(LSFT(KC_E)),ST_MACRO_1,    ST_MACRO_2,     ST_MACRO_3,     ST_MACRO_4,     LCTL(LSFT(KC_SPACE)),\n    TO(BASE),       OSM(MOD_LCTL),  OSM(MOD_LALT),  OSM(MOD_LGUI),  OSM(MOD_LSFT),  KC_TRANSPARENT,                                 KC_LEFT,        KC_DOWN,        KC_UP,          KC_RIGHT,       LGUI(LSFT(KC_F)),CW_TOGG,\n    KC_TRANSPARENT, UNDO,           CUT,            COPY,           PASTE,          REDO,                                           KC_HOME,        KC_PGDN,        KC_PAGE_UP,     KC_END,         LCTL(LSFT(KC_G)),KC_TRANSPARENT,\n                                                    KC_TRANSPARENT, KC_TRANSPARENT,                                 KC_TRANSPARENT, KC_DELETE\n  ),\n  // WIN — hold Enter (right thumb). AeroSpace on the left hand. Hold A (Shift) = move instead of focus.\n  [WIN] = LAYOUT_voyager(\n    TO(BASE),       KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT,                                 KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT,\n    KC_TRANSPARENT, KC_NO,          AS_SCRN,        AS_UP,          AS_THRW,        KC_NO,                                          KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT,\n    AS_SRVC,        KC_LSFT,        AS_LEFT,        AS_DOWN,        AS_RGHT,        AS_FULL,                                        KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT,\n    KC_TRANSPARENT, KC_NO,          AS_TILE,        AS_ACRD,        AS_SHRK,        AS_GROW,                                        KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT,\n                                                    AS_NEXT,        AS_PREV,                                        KC_TRANSPARENT, KC_TRANSPARENT\n  ),\n};\n\n// Which hand each key belongs to, for Chordal Hold. Thumbs are '*' so a\n// thumb layer-hold works with keys on either hand.\nconst char chordal_hold_layout[MATRIX_ROWS][MATRIX_COLS] PROGMEM = LAYOUT_voyager(\n  'L', 'L', 'L', 'L', 'L', 'L',            'R', 'R', 'R', 'R', 'R', 'R',\n  'L', 'L', 'L', 'L', 'L', 'L',            'R', 'R', 'R', 'R', 'R', 'R',\n  'L', 'L', 'L', 'L', 'L', 'L',            'R', 'R', 'R', 'R', 'R', 'R',\n  'L', 'L', 'L', 'L', 'L', 'L',            'R', 'R', 'R', 'R', 'R', 'R',\n                      '*', '*',            '*', '*'\n);\n\n// ── Combos (same key positions as before; left mods only) ──\nconst uint16_t PROGMEM combo0[] = { KC_Q, HM_A, COMBO_END};\nconst uint16_t PROGMEM combo1[] = { KC_Y, KC_H, COMBO_END};\nconst uint16_t PROGMEM combo2[] = { KC_E, KC_R, COMBO_END};\nconst uint16_t PROGMEM combo3[] = { HM_F, KC_V, COMBO_END};\nconst uint16_t PROGMEM combo4[] = { KC_W, HM_S, COMBO_END};\nconst uint16_t PROGMEM combo5[] = { HM_S, KC_X, COMBO_END};\n\ncombo_t key_combos[] = {\n    COMBO(combo0, SEL_ALL_COPY),               // Q+A  select all + copy\n    COMBO(combo1, LGUI(LSFT(KC_SPACE))),       // Y+H  Cmd+Shift+Space\n    COMBO(combo2, LALT(LGUI(KC_V))),           // E+R  Opt+Cmd+V\n    COMBO(combo3, PASTE),                      // F+V  paste\n    COMBO(combo4, COPY),                       // W+S  copy\n    COMBO(combo5, CUT),                        // S+X  cut\n};\n\nuint16_t get_tapping_term(uint16_t keycode, keyrecord_t *record) {\n    switch (keycode) {\n        case KC_TAB:\n        case ALL_T(KC_ESCAPE):\n        case HM_F:\n        case HM_J:\n        case SPC_NAV:\n        case BSP_NUM:\n            return TAPPING_TERM - 20;\n        case NUM_1:\n        case NAV_2:\n            return TAPPING_TERM + 100;  // deliberate hold, so fast typing never locks a layer\n        default:\n            return TAPPING_TERM;\n    }\n}\n\n// Flow Tap only for home-row mods, never for the thumb layer keys.\nbool is_flow_tap_key(uint16_t keycode) {\n    if ((get_mods() & (MOD_MASK_CG | MOD_BIT_LALT)) != 0) {\n        return false;\n    }\n    switch (get_tap_keycode(keycode)) {\n        case KC_A ... KC_Z:\n        case KC_DOT:\n        case KC_COMM:\n        case KC_SCLN:\n        case KC_SLSH:\n            return true;\n    }\n    return false;\n}\n\nbool process_record_user(uint16_t keycode, keyrecord_t *record) {\n  switch (keycode) {\n  case NUM_1:\n  case NAV_2:\n    // Held (not tapped): lock the layer instead of the momentary LT behaviour.\n    if (!record->tap.count) {\n      if (record->event.pressed) {\n        layer_move(keycode == NUM_1 ? NUM : NAV);\n      }\n      return false;\n    }\n    break;\n  case QK_MODS ... QK_MODS_MAX:\n    // Mouse and consumer keys (volume, media) with modifiers work inconsistently across operating systems,\n    // this makes sure that modifiers are always applied to the key that was pressed.\n    if (IS_MOUSE_KEYCODE(QK_MODS_GET_BASIC_KEYCODE(keycode))) {\n      if (record->event.pressed) {\n        add_mods(QK_MODS_GET_MODS(keycode));\n        send_keyboard_report();\n        wait_ms(2);\n        register_code(QK_MODS_GET_BASIC_KEYCODE(keycode));\n        return false;\n      } else {\n        wait_ms(2);\n        del_mods(QK_MODS_GET_MODS(keycode));\n      }\n    }\n    break;\n    case ST_MACRO_0:\n    if (record->event.pressed) {\n      SEND_STRING(SS_TAP(X_A));\n    }\n    break;\n    case ST_MACRO_1:\n    if (record->event.pressed) {\n      SEND_STRING(SS_TAP(X_LBRC)SS_DELAY(100)  SS_TAP(X_C));\n    }\n    break;\n    case ST_MACRO_2:\n    if (record->event.pressed) {\n      SEND_STRING(SS_TAP(X_LBRC)SS_DELAY(100)  SS_TAP(X_D));\n    }\n    break;\n    case ST_MACRO_3:\n    if (record->event.pressed) {\n      SEND_STRING(SS_TAP(X_RBRC)SS_DELAY(100)  SS_TAP(X_D));\n    }\n    break;\n    case ST_MACRO_4:\n    if (record->event.pressed) {\n      SEND_STRING(SS_TAP(X_SPACE)SS_DELAY(100)  SS_TAP(X_H)SS_DELAY(100)  SS_TAP(X_P));\n    }\n    break;\n    case SEL_ALL_COPY:\n    if (record->event.pressed) {\n      SEND_STRING(SS_LGUI(SS_TAP(X_A))SS_DELAY(100)  SS_LGUI(SS_TAP(X_C)));\n    }\n    break;\n\n    case RGB_SLD:\n      if (record->event.pressed) {\n        rgblight_mode(1);\n      }\n      return false;\n  }\n  return true;\n}\n"
+}
